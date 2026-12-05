@@ -14,8 +14,6 @@ If the `reshape` operation with given parameters is possible and legal, output t
 
  
 
-Original
-C
  **Example 1:** 
 
 ```
@@ -46,8 +44,8 @@ Output: [[1,2],[3,4]]
 
 **Language:** C  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 15.7 MB (beats 86.55%)  
-**Submitted:** 2026-12-05T17:29:30.214Z  
+**Memory:** 15.7 MB (beats 60.28%)  
+**Submitted:** 2026-12-05T17:06:08.390Z  
 
 ```c
 int** matrixReshape(int** mat, int matSize, int* matColSize, int r, int c, int* returnSize, int** returnColumnSizes) {
