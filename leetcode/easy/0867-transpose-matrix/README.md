@@ -41,9 +41,9 @@ Output: [[1,4],[2,5],[3,6]]
 ## Solution
 
 **Language:** C  
-**Runtime:** 0 ms  
-**Memory:** 8.4 MB  
-**Submitted:** 2026-12-05T17:12:09.065Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 15.9 MB (beats 30.57%)  
+**Submitted:** 2026-12-05T17:12:30.857Z  
 
 ```c
 int** transpose(int** matrix, int matrixSize, int* matrixColSize, int* returnSize, int** returnColumnSizes) {
